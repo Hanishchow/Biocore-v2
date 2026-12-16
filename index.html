@@ -4,6 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BioCore — Analysis Dashboard</title>
+  <link rel="canonical" href="https://hanishchow.github.io/Biocore-v2/" />
+  <meta name="author" content="Hanish Chowdary N" />
+  <meta name="description" content="Static browser dashboard for BioCore — submits compound and PDB queries to n8n and renders 7-step reports." />
+  <meta name="theme-color" content="#080b0f" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Hanish Chowdary — Projects" />
+  <meta property="og:title" content="BioCore Dashboard — 7-step compound-protein analysis UI" />
+  <meta property="og:description" content="Static HTML/CSS/JS dashboard for BioCore sending PubChem compound and RCSB PDB queries to n8n workflows and rendering structured reports." />
+  <meta property="og:url" content="https://hanishchow.github.io/Biocore-v2/" />
+  <meta property="og:image" content="https://hanishchow.github.io/projects/assets/og/geock-and-biocore.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BioCore Dashboard — 7-step compound-protein analysis UI" />
+  <meta name="twitter:description" content="Static HTML/CSS/JS dashboard for BioCore sending PubChem compound and RCSB PDB queries to n8n workflows and rendering structured reports." />
+  <meta name="twitter:image" content="https://hanishchow.github.io/projects/assets/og/geock-and-biocore.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;600&family=Syne:wght@400;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
@@ -206,5 +222,34 @@
   </main>
 
   <script src="script.js"></script>
+  <style>
+    .portfolio-back-pill {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      z-index: 999;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid #1e2a38;
+      background: rgba(8, 11, 15, 0.84);
+      backdrop-filter: blur(14px) saturate(160%);
+      -webkit-backdrop-filter: blur(14px) saturate(160%);
+      color: #c8d8e8;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      transition: transform 100ms ease-out, border-color 180ms ease, color 180ms ease;
+    }
+    .portfolio-back-pill:hover { border-color: #00e5a0; color: #00e5a0; }
+    .portfolio-back-pill:active { transform: scale(0.97); }
+    @media (prefers-reduced-motion: reduce) {
+      .portfolio-back-pill { transition: none; }
+    }
+  </style>
+  <a class="portfolio-back-pill" href="https://hanishchow.github.io/projects/">← All Projects</a>
 </body>
 </html>
